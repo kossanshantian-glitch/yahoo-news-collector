@@ -1,0 +1,15 @@
+﻿{
+  "manifest_version": 3,
+  "name": "ニュース見出し収集",
+  "version": "1.0",
+  "permissions": ["clipboardWrite"],
+  "host_permissions": [
+    "https://script.google.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://news.yahoo.co.jp/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
